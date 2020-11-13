@@ -34,13 +34,13 @@ If your application consists of IMS DB, use this extension.
 
 Use Cases of Extension:
 - 
-Analyze Mainframe Control Parameter files and create link between Cobol DB2 Program and JCL Step.
+Create link between IMS Cobol Program/PSB and JCL Step.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on UA.  It also an application end extension.  
+It has an application end extension.  
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.28.
 
@@ -126,7 +126,7 @@ none
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-None
+JCL Symbolic parameters is not supported in extension sdk.
 
 <a name="rn"></a>
 # Release Notes
