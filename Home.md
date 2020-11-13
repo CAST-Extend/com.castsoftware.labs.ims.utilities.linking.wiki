@@ -89,10 +89,7 @@ Simply right click the "combined group" schema and then select Manage Extensions
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-Note:
-
-1. Use it along with com.castsoftware.labs.ctl.discover to create '.ctl' files.
-2. Select this extension UA for analyzing Control parameter folder.
+None
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -108,7 +105,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 # What results can you expect?
 
 ## List of links between custom objects
-1. Call link between CTL File and the Cobol program.
+1. Call link between JCL Step and the Cobol program.
+2. Call link between JCL Step and IMS PSB.
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
