@@ -104,7 +104,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-## List of links between custom objects
+## List of links between objects
 1. Call link between JCL Step and the Cobol program.
 2. Call link between JCL Step and IMS PSB.
 
