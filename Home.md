@@ -105,3 +105,6 @@ JCL Symbolic parameters is not supported in extension sdk.
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
 support of FABHX034
+
+## Version 1.0.1 Release Notes
+* Added Linux compatibility
